@@ -73,6 +73,8 @@
             "Arm64" { "arm64" }
             Default { "unknown" }
         }
+        
+        Write-Host $architecture
 
         $Source = Get-ChildItem `
             "$env:TEMP\WebView2SDK\runtimes\win-$arch\native" `
@@ -92,3 +94,5 @@
     }
 
     $WebView2Folder = Get-WebView2Assemblies
+    
+    pause
